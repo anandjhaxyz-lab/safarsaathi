@@ -45,6 +45,15 @@ export function Hero() {
               &ldquo;{BUSINESS.tagline}&rdquo;
             </p>
 
+            <div className="mt-5 overflow-hidden rounded-2xl border border-gold-200/80 bg-ivory shadow-[0_16px_36px_-22px_rgba(15,61,46,0.35)] lg:hidden">
+              <div className="relative aspect-[5/4] w-full overflow-hidden">
+                <img src="/images/hero-ertiga.jpg" alt="White Maruti Suzuki Ertiga taxi on a scenic road near Deoghar" className="h-full w-full object-contain object-center" width={1280} height={1024} fetchPriority="high" />
+                <div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-forest-950/75 to-transparent px-4 pb-3 pt-8 text-white">
+                  <p className="font-display text-xl font-semibold">Travel in comfort.</p>
+                  <p className="mt-0.5 text-[11px] font-medium text-gold-100">7 Seater · AC · CNG</p>
+                </div>
+              </div>
+            </div>
             <p className="mt-4 max-w-xl text-[15px] leading-relaxed text-slate-600 sm:mt-5 sm:text-[17px]">
               Travel peacefully from <strong className="font-semibold text-forest-900">Deoghar to Basukinath</strong>, Baba Baidyanath Dham, and nearby sacred destinations in our clean, well-maintained{' '}
               <strong className="font-semibold text-forest-900">2026 Maruti Suzuki Ertiga CNG</strong> — a spacious 7-seater AC taxi built for calm, family-first journeys.
@@ -100,7 +109,7 @@ export function Hero() {
           </div>
 
           {/* Right visual showcase column */}
-          <div className="min-w-0">
+          <div className="min-w-0 hidden lg:block">
             <div className="relative [perspective:1400px]">
               {/* Subtle gold corner frame accent */}
               <div
