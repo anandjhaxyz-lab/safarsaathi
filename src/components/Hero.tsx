@@ -15,7 +15,7 @@ export function Hero() {
   return (
     <section
       id="home"
-      className="relative overflow-hidden bg-white py-10 sm:py-12 lg:py-14"
+      className="relative overflow-hidden bg-white py-7 sm:py-12 lg:py-14"
     >
       {/* Subtle ivory atmospheric wash on the right */}
       <div
@@ -28,7 +28,7 @@ export function Hero() {
       />
 
       <div className="relative mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-        <div className="grid items-center gap-8 lg:grid-cols-2 lg:gap-12">
+        <div className="grid items-center gap-6 sm:gap-8 lg:grid-cols-2 lg:gap-12">
           {/* Left copy column */}
           <div className="min-w-0">
             <div className="inline-flex items-center gap-2 rounded-full border border-gold-300/80 bg-gold-50 px-3.5 py-1.5 text-xs font-semibold tracking-wide text-gold-700">
@@ -36,7 +36,7 @@ export function Hero() {
               <span>Deoghar, Jharkhand &bull; Pilgrimage &amp; Family Taxi</span>
             </div>
 
-            <h1 className="mt-6 text-4xl font-semibold leading-[1.12] tracking-tight text-forest-950 sm:text-5xl lg:text-[3.5rem]">
+            <h1 className="mt-4 text-[2rem] font-semibold leading-[1.12] tracking-tight text-forest-950 sm:mt-6 sm:text-5xl lg:text-[3.5rem]">
               Deoghar Taxi Service &amp;{' '}
               <span className="italic text-forest-800">Pilgrimage Travel</span>
             </h1>
@@ -45,13 +45,13 @@ export function Hero() {
               &ldquo;{BUSINESS.tagline}&rdquo;
             </p>
 
-            <p className="mt-5 max-w-xl text-base leading-relaxed text-slate-600 sm:text-[17px]">
+            <p className="mt-4 max-w-xl text-[15px] leading-relaxed text-slate-600 sm:mt-5 sm:text-[17px]">
               Travel peacefully from <strong className="font-semibold text-forest-900">Deoghar to Basukinath</strong>, Baba Baidyanath Dham, and nearby sacred destinations in our clean, well-maintained{' '}
               <strong className="font-semibold text-forest-900">2026 Maruti Suzuki Ertiga CNG</strong> — a spacious 7-seater AC taxi built for calm, family-first journeys.
             </p>
 
             {/* Primary CTA group */}
-            <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:items-center">
+            <div className="mt-6 flex flex-col gap-3 sm:mt-8 sm:flex-row sm:items-center">
               <a
                 href={heroWaUrl}
                 target="_blank"
@@ -75,7 +75,7 @@ export function Hero() {
             </p>
 
             {/* Subtle trust attributes */}
-            <div className="mt-9 grid grid-cols-2 gap-4 border-t border-gold-200/70 pt-7 sm:grid-cols-4">
+            <div className="mt-6 grid grid-cols-2 gap-3 border-t border-gold-200/70 pt-5 sm:mt-9 sm:grid-cols-4 sm:gap-4 sm:pt-7">
               <div className="flex flex-col gap-1">
                 <Users className="h-4 w-4 text-gold-600" aria-hidden="true" />
                 <span className="text-sm font-semibold text-forest-950">7 Seater</span>

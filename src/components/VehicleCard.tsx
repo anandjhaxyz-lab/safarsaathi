@@ -155,11 +155,11 @@ export function VehicleCard({
   // Scalable multi-vehicle grid card (activates automatically when fleet grows > 1)
   return (
     <article className="card-premium flex flex-col overflow-hidden rounded-2xl border border-gold-200/80 bg-white">
-      <div className="relative aspect-[4/3] w-full overflow-hidden bg-ivory">
+      <div className="relative aspect-[4/3] w-full overflow-hidden bg-[#f5f5f3]">
         <img
           src={currentImage.src}
           alt={currentImage.alt}
-          className="h-full w-full object-cover object-center"
+          className="h-full w-full object-contain object-center p-2 sm:p-3"
           loading="lazy"
         />
         <div className="absolute left-3 top-3 flex items-center gap-2">
