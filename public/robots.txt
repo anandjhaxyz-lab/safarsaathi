@@ -1,0 +1,6 @@
+# SafarSaathi - Deoghar Taxi Service
+User-agent: *
+Allow: /
+
+# Update sitemap URL to your live production domain upon deployment
+Sitemap: https://safarsaathi.in/sitemap.xml

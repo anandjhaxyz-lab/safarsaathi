@@ -1,0 +1,105 @@
+@import "tailwindcss";
+
+@theme {
+  --color-forest-950: #08231a;
+  --color-forest-900: #0f3d2e;
+  --color-forest-800: #144d3b;
+  --color-forest-700: #1b634b;
+  --color-forest-600: #257a5d;
+  --color-forest-100: #e7f0ec;
+  --color-forest-50: #f3f7f5;
+
+  --color-gold-700: #7c5c1f;
+  --color-gold-600: #99742e;
+  --color-gold-500: #b89246;
+  --color-gold-400: #c9a45c;
+  --color-gold-300: #ddc184;
+  --color-gold-200: #ecdbb3;
+  --color-gold-100: #f6eed8;
+  --color-gold-50: #fbf8ef;
+
+  --color-ivory: #fafaf7;
+  --color-sand: #f4f2ec;
+
+  --font-serif: "Playfair Display", "Cormorant Garamond", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 5.5rem;
+    font-family: var(--font-sans);
+    background-color: #ffffff;
+    color: #16241f;
+  }
+
+  body {
+    overflow-x: hidden;
+  }
+
+  h1,
+  h2,
+  h3,
+  .font-display {
+    font-family: var(--font-serif);
+  }
+
+  :focus-visible {
+    outline: 2px solid #b89246;
+    outline-offset: 2px;
+  }
+}
+
+/* Subtle gold hairline divider */
+.gold-rule {
+  height: 1px;
+  background: linear-gradient(90deg, rgba(184, 146, 70, 0), rgba(184, 146, 70, 0.65), rgba(184, 146, 70, 0));
+}
+
+.gold-rule-left {
+  height: 2px;
+  background: linear-gradient(90deg, #b89246, rgba(184, 146, 70, 0.15));
+}
+
+/* Refined card hover lift */
+.card-premium {
+  transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1),
+    box-shadow 0.28s cubic-bezier(0.22, 1, 0.36, 1),
+    border-color 0.28s ease;
+}
+
+.card-premium:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 18px 40px -18px rgba(15, 61, 46, 0.14);
+  border-color: rgba(184, 146, 70, 0.55);
+}
+
+/* WhatsApp pulse — subtle, disabled when reduced motion is preferred */
+@keyframes softPulse {
+  0% {
+    box-shadow: 0 0 0 0 rgba(15, 61, 46, 0.38);
+  }
+  70% {
+    box-shadow: 0 0 0 14px rgba(15, 61, 46, 0);
+  }
+  100% {
+    box-shadow: 0 0 0 0 rgba(15, 61, 46, 0);
+  }
+}
+
+.wa-pulse {
+  animation: softPulse 2.8s ease-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .wa-pulse {
+    animation: none;
+  }
+  .card-premium:hover {
+    transform: none;
+  }
+}
