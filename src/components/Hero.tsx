@@ -45,6 +45,16 @@ export function Hero() {
               &ldquo;{BUSINESS.tagline}&rdquo;
             </p>
 
+            <div className="mt-5 grid grid-cols-2 gap-2.5 lg:hidden">
+              <a href={heroWaUrl} target="_blank" rel="noopener noreferrer" className="inline-flex min-h-12 items-center justify-center gap-2 rounded-full bg-forest-900 px-3 py-3 text-sm font-semibold text-white shadow-md transition hover:bg-forest-800">
+                <WhatsAppIcon className="h-5 w-5 shrink-0 text-gold-300" />
+                Book Now
+              </a>
+              <a href="#vehicle" className="inline-flex min-h-12 items-center justify-center gap-2 rounded-full border border-forest-900/25 bg-white px-3 py-3 text-sm font-semibold text-forest-900 transition hover:border-gold-500 hover:bg-gold-50/60">
+                Our Fleet
+                <ArrowDownRight className="h-4 w-4 shrink-0 text-gold-600" aria-hidden="true" />
+              </a>
+            </div>
             <div className="mt-5 overflow-hidden rounded-2xl border border-gold-200/80 bg-ivory shadow-[0_16px_36px_-22px_rgba(15,61,46,0.35)] lg:hidden">
               <div className="relative aspect-[5/4] w-full overflow-hidden">
                 <img src="/images/hero-ertiga.jpg" alt="White Maruti Suzuki Ertiga taxi on a scenic road near Deoghar" className="h-full w-full object-contain object-center" width={1280} height={1024} fetchPriority="high" />
@@ -60,7 +70,7 @@ export function Hero() {
             </p>
 
             {/* Primary CTA group */}
-            <div className="mt-6 flex flex-col gap-3 sm:mt-8 sm:flex-row sm:items-center">
+            <div className="mt-6 hidden flex-col gap-3 sm:mt-8 lg:flex lg:flex-row lg:items-center">
               <a
                 href={heroWaUrl}
                 target="_blank"
@@ -71,10 +81,10 @@ export function Hero() {
                 Book on WhatsApp
               </a>
               <a
-                href="#booking"
+                href="#vehicle"
                 className="inline-flex items-center justify-center gap-2 rounded-full border border-forest-900/25 bg-white px-7 py-3.5 text-[15px] font-semibold text-forest-900 transition hover:border-gold-500 hover:bg-gold-50/60"
               >
-                Get Fare Quote Form
+                Our Fleet
                 <ArrowDownRight className="h-4 w-4 text-gold-600" aria-hidden="true" />
               </a>
             </div>
